@@ -1,6 +1,6 @@
 # gamepad-wake
 
-Gets the **Ant Esports GP300 Pro V2** wireless controller recognised on a Mac.
+Makes the **Ant Esports GP300 Pro V2** wireless controller work on a Mac.
 
 Some USB gamepad dongles connect to a Mac but never show up as a controller. `gamepad-wake` runs quietly in the background and switches the dongle on whenever you plug it in. macOS then uses its own built-in Xbox controller driver.
 
@@ -24,7 +24,7 @@ Plug in the dongle and turn on the controller. The helper starts again by itself
 |---|---|---|
 | Ant Esports GP300 Pro V2 (2.4 GHz dongle) | `24c6:542a`, maker "ShanWan" | Apple silicon, macOS 27.0.1 |
 
-On this controller, the switch-on request moved the dongle to Xbox 360 mode, and macOS then listed it as a standard gamepad. Still to be confirmed: switching on by itself after a replug, and button presses in a game.
+On this controller, the switch-on request moved the dongle to Xbox 360 mode, macOS listed it as a standard gamepad, and it worked in a browser game in Chrome. Still to be confirmed: the helper switching it on by itself after a replug.
 
 Other controllers with the same dongle ID may work too, but haven't been tested.
 
