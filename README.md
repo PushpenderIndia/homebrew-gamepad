@@ -4,6 +4,10 @@ Gets the **Ant Esports GP300 Pro V2** wireless controller recognised on a Mac.
 
 Some USB gamepad dongles connect to a Mac but never show up as a controller. `gamepad-wake` runs quietly in the background and switches the dongle on whenever you plug it in. macOS then uses its own built-in Xbox controller driver.
 
+## Why this exists
+
+The Ant Esports GP300 Pro V2 doesn't officially support Mac. Its box lists only PC, PS3 and Android, and we couldn't find a Mac driver for it. When we plugged one into a Mac, the dongle connected but macOS never recognised it as a controller. So we worked out where it was getting stuck and wrote this small helper to get it going.
+
 ## Install
 
 You need [Homebrew](https://brew.sh). Paste this into Terminal:
