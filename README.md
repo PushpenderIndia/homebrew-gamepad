@@ -24,7 +24,7 @@ Plug in the dongle and turn on the controller. The helper starts again by itself
 |---|---|---|
 | Ant Esports GP300 Pro V2 (2.4 GHz dongle) | `24c6:542a`, maker "ShanWan" | Apple silicon, macOS 27.0.1 |
 
-On this controller, the switch-on request moved the dongle to Xbox 360 mode, macOS listed it as a standard gamepad, and it worked in a browser game in Chrome. Still to be confirmed: the helper switching it on by itself after a replug.
+On this controller, the switch-on request moved the dongle to Xbox 360 mode, macOS listed it as a standard gamepad, and it worked in a browser game in Chrome. The background helper also switches it on by itself when the dongle is plugged in.
 
 Other controllers with the same dongle ID may work too, but haven't been tested.
 
