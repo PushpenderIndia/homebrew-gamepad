@@ -1,8 +1,8 @@
 class GamepadWake < Formula
   desc "Switches on USB gamepad dongles that macOS leaves unconfigured"
   homepage "https://github.com/PushpenderIndia/homebrew-gamepad"
-  url "https://github.com/PushpenderIndia/homebrew-gamepad/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "666690aec2f98ed83bc773f4cb7b3566d18b9f422608fa2d9640e27c499ed9fa"
+  url "https://github.com/PushpenderIndia/homebrew-gamepad/archive/refs/tags/v1.0.1.tar.gz"
+  sha256 "eb9496c98a17d10fe434bf131437039a39526873a08af493482f99328fe019b5"
   license "MIT"
 
   depends_on :macos
