@@ -50,7 +50,7 @@ The dongle tries several USB identities until the computer accepts one:
 2. An Xbox One controller (`24c6:542a`)
 3. An Xbox 360 controller (`045e:028e`)
 
-macOS has no driver for the second identity, so it never selects a USB configuration, and the dongle stays there. `gamepad-wake` selects configuration 1, the standard "switch on" request that a driver would send. The dongle then moves on to the third identity, which macOS supports.
+macOS has no driver for the second identity, so nothing talks to the dongle, and it stays there. `gamepad-wake` does what a driver would do first: it selects configuration 1, then reads the greeting the dongle sends. The dongle then moves on to the third identity, which macOS supports.
 
 It is a small C program that uses Apple's IOKit. It needs no kernel extension, administrator password or security changes, never writes to the dongle's firmware, and makes no network connections. It waits for a USB event instead of polling.
 
